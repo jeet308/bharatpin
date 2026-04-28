@@ -1,0 +1,56 @@
+[build-system]
+requires      = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name            = "bharatpin"
+version         = "1.0.0"
+description     = "India-first PIN code intelligence library — 165,627 records, zero dependencies"
+readme          = "README.md"
+license         = "MIT"
+requires-python = ">=3.9"
+authors = [
+    { name = "Jeet Dadhania", email = "jeetdadhania308@gmail.com" },
+]
+keywords = [
+    "india", "pincode", "postal code", "zipcode", "bharatpin",
+    "indian address", "city", "district", "state", "geospatial",
+]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Developers",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+    "Topic :: Utilities",
+]
+
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7", "pytest-cov", "build", "twine"]
+
+[project.scripts]
+bharatpin = "bharatpin.cli:main"
+
+[project.urls]
+Homepage      = "https://github.com/jeet308/bharatpin"
+Repository    = "https://github.com/jeet308/bharatpin"
+Issues        = "https://github.com/jeet308/bharatpin/issues"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+bharatpin = ["data/*.csv"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts   = "-v"
