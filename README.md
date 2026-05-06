@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/bharatpin_logo.svg" alt="BharatPin" width="340"/>
+  <img src="https://raw.githubusercontent.com/jeet308/bharatpin/main/assets/bharatpin_logo.svg" alt="BharatPin" width="340"/>
 </p>
 
 <p align="center">
@@ -260,7 +260,7 @@ bharatpin/
 Pull requests are welcome. For major changes, open an issue first.
 
 ```bash
-git clone https://github.com/yourname/bharatpin
+git clone https://github.com/jeet308/bharatpin
 cd bharatpin
 pip install -e ".[dev]"
 pytest tests/ -v
